@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Pets - PawFect Match</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../pages css/pets.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">🐾 PawFect Match</div>
+                </div>
+                <div class="nav-container">
+                    <nav>
+                        <ul>
+                            <li><a href="../index.html">Home</a></li>
+                            <li><a href="pets.html" class="active">Pets</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="signup.html" class="signup-btn">Sign Up ></a></li>   
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="pets-hero">
+            <div class="container">
+                <h1>Find Your Perfect Companion</h1>
+                <p>Browse our amazing pets waiting for their forever homes</p>
+                <div class="quick-stats">
+                    <span class="stat">🐕 <strong>25</strong> Dogs</span>
+                    <span class="stat">🐱 <strong>18</strong> Cats</span>
+                    <span class="stat">🐰 <strong>8</strong> Others</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search & Filters Section -->
+        <section class="search-filters">
+            <div class="container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search by name, breed, or traits..." />
+                    <button id="searchBtn">🔍</button>
+                </div>
+                
+                <div class="filters-container">
+                    <h3>Filter By:</h3>
+                    <div class="filters-grid">
+                        <div class="filter-group">
+                            <label>Pet Type</label>
+                            <select id="typeFilter">
+                                <option value="">All Types</option>
+                                <option value="Dog">Dogs</option>
+                                <option value="Cat">Cats</option>
+                                <option value="Rabbit">Rabbits</option>
+                                <option value="Bird">Birds</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Size</label>
+                            <select id="sizeFilter">
+                                <option value="">All Sizes</option>
+                                <option value="Small">Small</option>
+                                <option value="Medium">Medium</option>
+                                <option value="Large">Large</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Age</label>
+                            <select id="ageFilter">
+                                <option value="">All Ages</option>
+                                <option value="Puppy">Puppy/Kitten</option>
+                                <option value="Young">Young</option>
+                                <option value="Adult">Adult</option>
+                                <option value="Senior">Senior</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Energy Level</label>
+                            <select id="energyFilter">
+                                <option value="">All Levels</option>
+                                <option value="low">Low Energy</option>
+                                <option value="moderate">Moderate</option>
+                                <option value="high">High Energy</option>
+                                <option value="very-high">Very High</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-actions">
+                        <button id="clearFilters" class="clear-btn">Clear All Filters</button>
+                        <span id="resultsCount" class="results-count">Showing all pets</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pets Grid Section -->
+        <section class="pets-section">
+            <div class="container">
+                <div class="pets-grid" id="petsGrid">
+                    <!-- Pets will be populated by JavaScript -->
+                </div>
+                
+                <div class="no-results" id="noResults" style="display: none;">
+                    <div class="no-results-content">
+                        <span class="no-results-icon">😔</span>
+                        <h3>No pets found</h3>
+                        <p>Try adjusting your filters or search terms</p>
+                        <button onclick="clearAllFilters()" class="btn-primary">Clear Filters</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pet Detail Modal -->
+        <div class="modal" id="petModal">
+            <div class="modal-content">
+                <span class="close" id="closeModal">&times;</span>
+                <div class="modal-body" id="modalBody">
+                    <!-- Pet details will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Can't Find the Perfect Match?</h2>
+                    <p>Try our AI-powered matching system to find pets that fit your lifestyle perfectly!</p>
+                    <div class="cta-buttons">
+                        <a href="../index.html#ai-match" class="btn-primary">Try AI Matching</a>
+                        <a href="contact.html" class="btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../pages.js/pets.js"></script>
+</body>
+</html>

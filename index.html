@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawFect Match- Find your Perfect Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">🐾 PawFect Match</div>
+                </div>
+                    <!-- This is the navigation menu -->
+                    <div class="nav-container">
+                      <nav>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="pages/pets.html">Pets</a></li>
+                            <li><a href="pages/about.html">About</a></li>
+                            <li><a href="pages/contact.html">Contact</a></li>
+                            <li><a href="pages/signup.html" class="signup-btn">Sign Up ></a></li>   
+                        </ul>
+                      </nav>
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Find Your Perfect Companion</h1>
+                        <p>Discover loving pets waiting for their forever homes with AI-powered matching</p>
+                        <button class="cta-button" onclick="scrollToPets()">Start Your Journey 🐾</button>
+                    </div>
+                    <div class="hero-image">
+                        <div class="dog-image">
+                            🐕‍🦺
+                            <div class="happiness-effects">
+                                <span class="heart">❤️</span>
+                                <span class="star">⭐</span>
+                                <span class="paw">🐾</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- AI Perfect Match Section -->
+         
+<section class="ai-match-section">
+    <div class="container">
+        <h2>🤖 AI-Powered Perfect Match</h2>
+        <p class="ai-subtitle">Let our smart AI find your ideal furry companion based on your lifestyle and preferences!</p>
+        
+        <div class="match-form-container">
+            <form class="match-form" id="aiMatchForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="lifestyle">🏃‍♂️ Your Lifestyle</label>
+                        <select id="lifestyle" required>
+                            <option value="">Choose your activity level</option>
+                            <option value="very-active">Very Active - I love outdoor adventures!</option>
+                            <option value="moderately-active">Moderately Active - I enjoy regular walks</option>
+                            <option value="calm">Calm & Relaxed - I prefer cozy indoor time</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">📚 Pet Experience</label>
+                        <select id="experience" required>
+                            <option value="">Select your experience</option>
+                            <option value="first-time">First-time pet owner</option>
+                            <option value="some">Some experience with pets</option>
+                            <option value="experienced">Very experienced pet owner</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="housing">🏠 Living Situation</label>
+                        <select id="housing" required>
+                            <option value="">Where do you live?</option>
+                            <option value="apartment">Apartment/Condo</option>
+                            <option value="house-small">House with small yard</option>
+                            <option value="house-large">House with large yard</option>
+                            <option value="farm">Farm/Rural property</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="time">⏰ Available Time</label>
+                        <select id="time" required>
+                            <option value="">Daily time for pet care</option>
+                            <option value="minimal">1-2 hours per day</option>
+                            <option value="moderate">3-4 hours per day</option>
+                            <option value="lots">5+ hours per day</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="preferences">❤️ Special Preferences (Optional)</label>
+                    <textarea id="preferences" placeholder="Tell us what you're looking for in a pet... (e.g., good with kids, hypoallergenic, senior pet, etc.)" rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="ai-match-btn">
+                    ✨ Find My Perfect Match! ✨
+                </button>
+            </form>
+        </div>
+      
+        <div class="match-results" id="matchResults" style="display: none;">
+            <h3>🎉 Your AI-Matched Pets!</h3>
+            <div class="matched-pets" id="matchedPets"></div>
+        </div>
+    </div>
+</section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
